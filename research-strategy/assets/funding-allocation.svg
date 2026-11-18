@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="350" viewBox="0 0 1100 350" role="img" aria-labelledby="title desc">
+<title id="title">Hypothetical Research Allocation — $10 Million</title>
+<desc id="desc">Five-year illustrative allocation: AI Safety and Security 40 percent, $4 million; Governance and International Policy 15 percent, $1.5 million; Forecasting, Capabilities and Risks 45 percent, $4.5 million.</desc>
+<rect width="1100" height="350" fill="#0d0e10" rx="18"/>
+<rect x="1" y="1" width="1098" height="348" fill="none" stroke="#34363a" rx="18"/>
+<g font-family="Arial, sans-serif" fill="#e9e9eb">
+<text x="32" y="40" font-size="17" fill="#b7b7bb">HYPOTHETICAL RESEARCH ALLOCATION</text>
+<text x="32" y="83" font-size="34" font-weight="bold">$10,000,000</text>
+<text x="32" y="110" font-size="17" fill="#acadb3">Five-year research portfolio · Illustrative scenario</text>
+</g>
+<clipPath id="bar"><rect x="32" y="137" width="1036" height="30" rx="10"/></clipPath>
+<g clip-path="url(#bar)"><rect x="32" y="137" width="414.4" height="30" fill="#5B8CA8"/><rect x="446.4" y="137" width="155.4" height="30" fill="#B49A68"/><rect x="601.8" y="137" width="466.2" height="30" fill="#927255"/></g>
+<g font-family="Arial, sans-serif" font-size="19" fill="#e9e9eb" font-weight="bold">
+<circle cx="41" cy="207" r="7" fill="#5B8CA8"/><text x="61" y="213">AI Safety &amp; Security</text><text x="1068" y="213" text-anchor="end">40% · $4.0M</text>
+<circle cx="41" cy="262" r="7" fill="#B49A68"/><text x="61" y="268">Governance &amp; International Policy</text><text x="1068" y="268" text-anchor="end">15% · $1.5M</text>
+<circle cx="41" cy="317" r="7" fill="#927255"/><text x="61" y="323">Forecasting, Capabilities &amp; Risks</text><text x="1068" y="323" text-anchor="end">45% · $4.5M</text>
+</g></svg>
