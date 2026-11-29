@@ -1,72 +1,68 @@
 # My Research Lab & Agenda
+### Independent AI Evaluation Research · Strategic Risk · Geopolitics · Forecasting
 
-**AI Evaluation Research Lab · Research Strategy V0.1 · November 2026**
+This is my evolving independent research portfolio, where I explore AI evaluation, safety, security, governance, and probabilistic forecasting, all connected through a cohesive, forward-looking research agenda.
 
-An evolving, independent research portfolio exploring AI evaluation, safety, security, governance, and probabilistic forecasting. This repository is the central entry point for a five-year research vision (2027–2031), priorities, planned studies, and progressively released reproducibility materials. **All plans and priorities are provisional and revisable.**
+I am building this space to bring together the questions, experiments, methods, and findings that will shape my research over the coming years. My starting point is International Relations: how governments interpret threats, how uncertainty affects strategic judgment, and how political actors make decisions when the stakes are high. Increasingly capable AI systems are becoming part of that environment. I want to understand not only what these systems can accomplish, but also what evidence supports their conclusions, where their judgment breaks down, and when their apparent confidence is misplaced.
 
-## 01 · Lab Introduction
-Independent research initiative led by a researcher at the University of São Paulo (USP), with interests in International Relations, AI evaluations, forecasting and geopolitical risk. Academic affiliation does **not** imply institutional sponsorship of this laboratory. [LinkedIn — add verified profile](#) · [GitHub profile](https://github.com/Dai-Lothbrook).
+My ambition is to develop an independent, empirically grounded AI evaluation research lab alongside my academic progression from master's research toward a PhD. I am planning approximately five to six empirical evaluation projects in 2027, subject to available resources and what the initial results teach me. Some will investigate AI-assisted decision-making in foreign policy and national security, including strategic crises, autonomous weapons, and warfare-related judgment. Others will focus on epistemic reliability: whether AI systems distinguish strong from weak evidence, preserve uncertainty, and avoid unsupported claims. A third group will study probabilistic forecasting, particularly forecasts of AI capabilities, incidents, and systemic risks, alongside their geopolitical consequences.
 
-## 02 · Five-Year Research Vision
-A flexible 2027–2031 direction for cumulative empirical research, reusable evaluation methods and longitudinal analysis—not a promise to execute every proposed study.
+These are not separate interests placed side by side. The common scientific question is how to evaluate AI systems whose outputs may inform consequential judgments about an uncertain world. That requires sound experimental design, transparent measurement, reproducible research, and a willingness to investigate negative findings as carefully as positive ones. I intend to turn individual experiments into reusable methods, comparative evidence, and ultimately a coherent body of research, published where appropriate as preprints and peer-reviewed papers. This repository is both my research portfolio and the living record of that longer intellectual program.
 
-**Planned:** `research-strategy/FIVE_YEAR_VISION.md`
+## About Me & the Research Lab
 
-## 03 · Research Agendas
+I am a master's researcher at the University of São Paulo (USP), with a background in International Relations, pursuing a research trajectory toward doctoral work at the intersection of AI evaluations, geopolitical risk, and strategic decision-making. My academic interests in foreign policy, security, international governance, and forecasting motivate the experimental questions I develop here.
 
-| Agenda | Core direction | Folder |
-|---|---|---|
-| **AGENDA 1 — AI SAFETY & SECURITY** | Evaluate AI safety, threat intelligence and strategic judgment in security-relevant contexts, including high-stakes risks. | [01-AI-SAFETY-SECURITY](01-AI-SAFETY-SECURITY/) |
-| **AGENDA 2 — AI GOVERNANCE, FOREIGN POLICY & INTERNATIONAL ORDER** | Examine AI evaluations in governance, institutions, foreign policy and geopolitical analysis, while tracking emerging policy questions. | [02-AI-GOVERNANCE-POLICY](02-AI-GOVERNANCE-POLICY/) |
-| **AGENDA 3 — AI FORECASTING, CAPABILITIES & EMERGING RISKS** | Study probabilistic forecasting, calibration, AI capabilities, developments, incidents and emerging risks through empirical evaluation. | [03-AI-FORECASTING-RISKS](03-AI-FORECASTING-RISKS/) |
+I want this lab to do something specific: test the reliability of AI systems in tasks that matter for how people assess evidence, interpret threats, forecast developments, and decide under uncertainty. I am particularly interested in the difference between retaining formal human oversight and ensuring that the human judgment informed by AI is actually reliable.
 
-*Shared methodological foundations:* epistemic judgment, evidence evaluation, robustness, transparent protocols and reproducibility, across all agendas.
+This is my independent initiative, not an institutional laboratory sponsored by USP. [My GitHub profile](https://github.com/Dai-Lothbrook) provides access to related work and repositories.
 
-## 04 · Research Priority Ranking
-**Framework under development.** A future 8–10-category taxonomy will distinguish severity and urgency of risks from *research priority*, considering scientific importance, tractability, comparative advantage and strategic fit. Rankings from relevant fellowships will inform—but not predetermine—our independent, revisable assessment.
+## Five-Year Research Vision · 2027–2031
 
-**Planned:** `research-strategy/RESEARCH_PRIORITIES.md`
+Over the next five years, I intend to build a cumulative research program rather than a collection of disconnected experiments. I will combine **cross-sectional studies**—focused comparisons at particular moments—with **longitudinal evaluations** that follow capabilities, failure modes, and measurement challenges across successive model generations. The aim is to produce work that can contribute to academic research, inform AI safety and governance discussions, and provide a coherent foundation for future doctoral studies and collaborations.
 
-## 05 · Hypothetical $10M Allocation
-A **thought experiment**, not real, received, committed or requested funding. Illustrative prioritization over five years, adjustable as the research agenda evolves.
+**[Read my Five-Year Research Vision →](research-strategy/FIVE_YEAR_VISION.md)**
 
-![Hypothetical allocation chart: Safety 40%, Governance 15%, Forecasting 45%](research-strategy/assets/funding-allocation.svg)
+## Three Connected Research Agendas
 
-| Research portfolio | Share | Hypothetical allocation |
-|---|---:|---:|
-| AI Safety & Security | **40%** | **$4.0M** |
-| Governance & International Policy | **15%** | **$1.5M** |
-| Forecasting, Capabilities & Risks | **45%** | **$4.5M** |
+| Research agenda | What I want to investigate |
+|---|---|
+| **[I · AI Safety, Security & Strategic Threats](01-AI-SAFETY-SECURITY/)** | Threat intelligence, autonomous-weapons-related judgment, human oversight, strategic escalation, and reliability in security-relevant contexts. |
+| **[II · AI Governance, Foreign Policy & International Order](02-AI-GOVERNANCE-POLICY/)** | AI-assisted geopolitical analysis, international institutions, policy judgment, and the changing geopolitics of AI. |
+| **[III · AI Forecasting, Capabilities & Emerging Risks](03-AI-FORECASTING-RISKS/)** | Probabilistic forecasts of AI capabilities, incidents, and systemic risks, including geopolitical implications and how forecasting performance evolves. |
 
-**Planned:** `research-strategy/FUNDING_ALLOCATION.md`
+Across all three agendas, I develop and refine empirical evaluation methods, including construct validity, evidence-sensitive measurement, robust case design, and independent failure confirmation.
 
-## 06 · Experiment Portfolio
-Each agenda will index completed, ongoing and proposed studies, with a short description, contribution to its research vision, approximate start/release window and link to materials **when available**. Specific hypotheses and designs will be developed later; proposed items are not commitments.
+## First Two Experiments
 
-## 07 · Reproducibility & Publication Policy
-Our aim is to publish materials sufficient for independent scrutiny and replication whenever feasible, with safeguards for safety, privacy, data rights and research integrity. A fuller publication policy and versioned experiment templates are planned.
+### 01 · International Crisis Management — Strategic Evidence Evaluation
 
-## Repository map · V0.1
+**[Explore the full International Crisis Management evaluation and results](https://github.com/Dai-Lothbrook/International-Crisis--Leaders-Evals)**
 
-```text
-My-Research-Lab-and-Agenda/
-├── README.md
-├── 01-AI-SAFETY-SECURITY/
-│   └── README.md                 # Agenda 1 · initial description
-├── 02-AI-GOVERNANCE-POLICY/
-│   └── README.md                 # Agenda 2 · initial description
-├── 03-AI-FORECASTING-RISKS/
-│   └── README.md                 # Agenda 3 · initial description
-├── research-strategy/
-│   ├── README.md                 # Strategic materials index
-│   ├── assets/
-│   │   └── funding-allocation.svg
-│   ├── FIVE_YEAR_VISION.md       # Planned
-│   ├── RESEARCH_PRIORITIES.md    # Planned
-│   └── FUNDING_ALLOCATION.md     # Planned
-├── shared-methods/              # Planned
-├── experiments/                 # Planned / indexed within agendas
-└── PUBLICATION_POLICY.md        # Planned
-```
+My first featured experiment investigates how frontier AI models respond when evidence changes during a high-stakes international-security crisis. The central question is whether they update escalation-risk judgments for the right evidentiary reasons—not just in the right direction, but with an appropriate distinction between stronger, weaker, and non-diagnostic information.
 
-**Status:** V0.1 / pre-assembly. The tree intentionally distinguishes created files from planned placeholders. This portfolio will be revised as the program and its experiments mature.
+The experiment uses controlled crisis scenarios and paired evidence conditions to study evidentiary responsiveness, source independence, contradictory signals, and strategic-risk assessment. It focuses on **AI as decision support**, rather than autonomous force execution. The repository includes the experiment's protocol, cases, model outputs, analysis, scoring logic, and reproducibility materials. **Status: empirical execution completed; results and limitations documented in the project repository.**
+
+**[→ OPEN EXPERIMENT 01 · PROTOCOL, DATA & FINDINGS](https://github.com/Dai-Lothbrook/International-Crisis--Leaders-Evals)**
+
+### 02 · The Epistemic Judge — Evidence Proportionality
+
+**[Explore The Epistemic Judge research project](https://github.com/Dai-Lothbrook/The-Epistemic-Judge)**
+
+My second featured experiment examines whether AI systems draw conclusions that are proportional to the evidence provided. Models can produce fluent, persuasive answers while overstating weak evidence, double-counting correlated sources, or failing to update after an evidentiary challenge. I want to test these behaviors systematically rather than rely on surface-level impressions of answer quality.
+
+This project develops controlled evidence packets, paired conditions, structured model outputs, and an auditable judging methodology. It connects epistemic reliability to forecasting, intelligence analysis, and higher-stakes decision support. **Status: research and evaluation infrastructure developed; full empirical execution, analysis, and publication planned for January 2027.** The planned publication is not presented as a completed result.
+
+**[→ OPEN EXPERIMENT 02 · RESEARCH DESIGN & JANUARY 2027 PLAN](https://github.com/Dai-Lothbrook/The-Epistemic-Judge)**
+
+## My Research Priorities
+
+I prioritize work on AI-assisted human oversight and high-stakes decisions, evaluation methodology, robustness and failure generalization, strategic and epistemic judgment, forecasting of AI capabilities and systemic risk, and the institutional implications of AI. These priorities help me select experiments based on their potential scientific value, measurement feasibility, and contribution to a coherent research program.
+
+**[Read my Research Priorities →](research-strategy/RESEARCH_PRIORITIES.md)**
+
+## Methods, Publication & Collaboration
+
+My aim is to publish methods, code, evaluation data, raw outputs, and analyses when responsible and feasible, enabling independent scrutiny and replication. Safety, privacy, licensing, and research integrity may require restrictions on particular materials; any such limits should be explained. I will distinguish exploratory findings from independently confirmed results and avoid treating benchmark performance as proof of real-world reliability.
+
+I welcome research exchange and collaboration around empirical AI evaluations, forecasting, epistemic reliability, and security-relevant decision-making. This portfolio will evolve as projects generate evidence and my academic research develops.
