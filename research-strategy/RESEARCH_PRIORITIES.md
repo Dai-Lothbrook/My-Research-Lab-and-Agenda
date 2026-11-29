@@ -1,48 +1,24 @@
-# Research Priorities & Decision Framework | V0.1
+# My Research Priorities
 
-**Status:** Initial working framework, not a finalized ranking. November 2026.
+I am developing an independent research agenda around the evaluation of AI systems in situations where uncertainty, evidence, and human judgment matter. My priorities reflect the questions I most want to investigate over the next five years, especially in national security, foreign policy, AI safety, and the forecasting of AI-related developments. I also want to build reliable evaluation methodologies that allow me to distinguish genuine model failures from measurement problems. The order below is my current research preference, not a universal ranking of AI risks. I expect to revise it as I complete experiments, improve my methods, and learn where I can contribute most.
 
-## Purpose
-Distinguish **importance of a risk** from **priority for this research lab**. A serious problem may be a lower near-term research priority if the lab cannot measure it defensibly; a tractable methodological problem may be highly valuable because it enables several future studies.
+## Priority Order
 
-## Provisional research taxonomy (nine categories)
-1. Strategic and epistemic judgment
-2. Evidence fidelity and uncertainty representation
-3. Probabilistic forecasting and calibration
-4. Threat intelligence and security-relevant reasoning
-5. Human oversight and AI-assisted high-stakes decisions
-6. Evaluation methodology and measurement validity
-7. Robustness, distribution shift, and failure generalization
-8. AI governance and international institutional implications
-9. Emerging capabilities, incidents, and systemic risks
+1. **Human Oversight & AI-Assisted High-Stakes Decisions** — The reliability of human decisions supported by AI, especially in strategic security, autonomous-weapons-related judgment, and foreign policy.
+2. **Evaluation Methodology & Measurement Validity** — Construct validity, reliable grading, case design, independent confirmation, and reproducible empirical methods.
+3. **Robustness, Distribution Shift & Failure Generalization** — Whether model behavior and failure modes persist across cases, conditions, prompts, models, and changing environments.
+4. **Strategic & Epistemic Judgment** — How AI systems interpret incomplete or conflicting information, weigh evidence, and express uncertainty when making consequential assessments.
+5. **Probabilistic Forecasting of AI Capabilities, Incidents & Systemic Risks** — How well models forecast AI development, incidents, and systemic risks, and how their forecasting competence changes over time.
+6. **AI Governance & International Institutional Implications** — The connection between model capabilities, regulation, foreign policy, international institutions, and the geopolitics of AI.
 
-These categories are overlapping lenses, not mutually exclusive programs.
+Evidence fidelity, source dependence, uncertainty preservation, and threat intelligence are important **cross-cutting research topics** within these six priorities, rather than separate items in this ranking.
 
-## Scoring framework (draft; 1–5 each)
-| Dimension | Question |
-|---|---|
-| Scientific importance | Would a credible result materially advance understanding? |
-| Risk relevance / urgency | Does the question address consequential, timely uncertainty? |
-| Measurement feasibility | Can the construct and outcome be evaluated defensibly? |
-| Experimental tractability | Can a useful study be executed with available time, data and resources? |
-| Novelty / contribution | Is there a plausible contribution beyond existing benchmarks? |
-| Comparative advantage | Does the lab bring a distinctive domain or methodological perspective? |
-| Cumulative value | Will findings or artifacts support future studies? |
-| Funding / collaboration fit | Is there a credible path to external support or partnership? |
+## How I Will Choose Experiments
 
-**Initial decision rule:** score each dimension separately; do not collapse into a single authoritative number until weights and evidence are justified. Record confidence and principal bottleneck. Distinguish priority from readiness: *explore*, *pilot*, *validate*, *publish/extend*, or *defer*.
+I will assess potential experiments through scientific significance, relevance to high-stakes risks, tractability, measurement feasibility, originality, comparative advantage, and their potential to support future studies. I also want to consider the resources, expertise, and collaborations required.
 
-## Near-term provisional emphasis
-- **Methodological foundation:** construct validity, measurement/grader calibration, failure detection versus confirmation, independent case sampling.
-- **Empirical applications:** epistemic judgment, forecasting/calibration, threat intelligence.
-- **Cross-cutting translation:** security and governance relevance, with bounded claims and appropriate release safeguards.
+I will not treat the highest observed failure count as sufficient evidence that a construct deserves priority. A useful exploratory result must be followed by careful measurement verification and, where possible, confirmation on new cases. I will distinguish an **exploratory hypothesis**, a **validated empirical finding**, and a **broader claim about model reliability**.
 
-## Portfolio review process
-1. Register the construct, scientific question, hypothesized failure and target population.
-2. Identify the ground-truth strategy and possible measurement artifacts.
-3. Estimate cost, case diversity, repetitions, model coverage and confirmation budget.
-4. Conduct small-scale exploratory screening where justified.
-5. Prioritize by credible scientific value, not raw failure counts.
-6. Confirm selected findings on new cases before making broad claims.
+This is a living research priority list. It guides my first projects and future doctoral interests without turning every proposed topic into a fixed commitment.
 
-External fellowship taxonomies and priorities may inform future revisions but do not determine this independent ranking. **Next revision:** attach evidence and provisional scores to named projects, after reviewing existing experiments and fellowship references.
+**[Back to my research portfolio](../README.md)** · **[My five-year research vision](FIVE_YEAR_VISION.md)**
